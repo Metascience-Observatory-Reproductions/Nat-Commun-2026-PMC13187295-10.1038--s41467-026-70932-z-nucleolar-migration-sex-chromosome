@@ -1,0 +1,114 @@
+MATCH Fig.2D row 8 columns [8..15] n=8 seed=1 normal stream_offset=0 max_resid=4.35e-05 tol=7.50e-05
+MATCH Fig.2D row 8 columns [8..16] n=9 seed=1 normal stream_offset=0 max_resid=4.21e-05 tol=7.50e-05
+MATCH Fig.2D row 8 columns [8..17] n=10 seed=1 normal stream_offset=0 max_resid=4.44e-05 tol=7.50e-05
+MATCH Fig.2D row 8 columns [8..18] n=11 seed=1 normal stream_offset=0 max_resid=4.45e-05 tol=7.50e-05
+MATCH Fig.2D row 8 columns [8..19] n=12 seed=1 normal stream_offset=0 max_resid=4.44e-05 tol=7.50e-05
+MATCH Fig.2D row 8 columns [8..20] n=13 seed=1 normal stream_offset=0 max_resid=4.47e-05 tol=7.50e-05
+MATCH Fig.2D row 8 columns [8..21] n=14 seed=1 normal stream_offset=0 max_resid=4.42e-05 tol=7.50e-05
+MATCH Fig.2D row 8 columns [8..22] n=15 seed=1 normal stream_offset=0 max_resid=4.37e-05 tol=7.50e-05
+MATCH Fig.2D row 8 columns [9..16] n=8 seed=1 normal stream_offset=1 max_resid=4.22e-05 tol=7.50e-05
+MATCH Fig.2D row 8 columns [9..17] n=9 seed=1 normal stream_offset=1 max_resid=4.46e-05 tol=7.50e-05
+MATCH Fig.2D row 8 columns [9..18] n=10 seed=1 normal stream_offset=1 max_resid=4.48e-05 tol=7.50e-05
+MATCH Fig.2D row 8 columns [9..19] n=11 seed=1 normal stream_offset=1 max_resid=4.43e-05 tol=7.50e-05
+MATCH Fig.2D row 8 columns [9..20] n=12 seed=1 normal stream_offset=1 max_resid=4.47e-05 tol=7.50e-05
+MATCH Fig.2D row 8 columns [9..21] n=13 seed=1 normal stream_offset=1 max_resid=4.43e-05 tol=7.50e-05
+MATCH Fig.2D row 8 columns [9..22] n=14 seed=1 normal stream_offset=1 max_resid=4.39e-05 tol=7.50e-05
+MATCH Fig.2D row 8 columns [10..17] n=8 seed=1 normal stream_offset=2 max_resid=4.65e-05 tol=7.50e-05
+MATCH Fig.2D row 8 columns [10..18] n=9 seed=1 normal stream_offset=2 max_resid=4.66e-05 tol=7.50e-05
+MATCH Fig.2D row 8 columns [10..19] n=10 seed=1 normal stream_offset=2 max_resid=4.57e-05 tol=7.50e-05
+MATCH Fig.2D row 8 columns [10..20] n=11 seed=1 normal stream_offset=2 max_resid=4.60e-05 tol=7.50e-05
+MATCH Fig.2D row 8 columns [10..21] n=12 seed=1 normal stream_offset=2 max_resid=4.55e-05 tol=7.50e-05
+MATCH Fig.2D row 8 columns [10..22] n=13 seed=1 normal stream_offset=2 max_resid=4.49e-05 tol=7.50e-05
+MATCH Fig.2D row 8 columns [11..18] n=8 seed=1 normal stream_offset=3 max_resid=4.59e-05 tol=7.50e-05
+MATCH Fig.2D row 8 columns [11..19] n=9 seed=1 normal stream_offset=3 max_resid=4.51e-05 tol=7.50e-05
+MATCH Fig.2D row 8 columns [11..20] n=10 seed=1 normal stream_offset=3 max_resid=4.55e-05 tol=7.50e-05
+MATCH Fig.2D row 8 columns [11..21] n=11 seed=1 normal stream_offset=3 max_resid=4.50e-05 tol=7.50e-05
+MATCH Fig.2D row 8 columns [11..22] n=12 seed=1 normal stream_offset=3 max_resid=4.42e-05 tol=7.50e-05
+MATCH Fig.2D row 8 columns [12..19] n=8 seed=1 normal stream_offset=4 max_resid=3.18e-05 tol=7.50e-05
+MATCH Fig.2D row 8 columns [12..20] n=9 seed=1 normal stream_offset=4 max_resid=3.21e-05 tol=7.50e-05
+MATCH Fig.2D row 8 columns [12..21] n=10 seed=1 normal stream_offset=4 max_resid=3.32e-05 tol=7.50e-05
+MATCH Fig.2D row 8 columns [12..22] n=11 seed=1 normal stream_offset=4 max_resid=3.64e-05 tol=7.50e-05
+MATCH Fig.2D row 8 columns [13..20] n=8 seed=1 normal stream_offset=5 max_resid=3.45e-05 tol=7.50e-05
+MATCH Fig.2D row 8 columns [13..21] n=9 seed=1 normal stream_offset=5 max_resid=3.54e-05 tol=7.50e-05
+MATCH Fig.2D row 8 columns [13..22] n=10 seed=1 normal stream_offset=5 max_resid=3.73e-05 tol=7.50e-05
+MATCH Fig.2D row 8 columns [14..21] n=8 seed=1 normal stream_offset=6 max_resid=3.19e-05 tol=7.50e-05
+MATCH Fig.2D row 8 columns [14..22] n=9 seed=1 normal stream_offset=6 max_resid=3.31e-05 tol=7.50e-05
+MATCH Fig.2D row 8 columns [15..22] n=8 seed=1 normal stream_offset=7 max_resid=3.30e-05 tol=7.50e-05
+MATCH Extended Data Fig.7A-B column 2 rows [8..15] n=8 seed=1 normal stream_offset=0 max_resid=4.77e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [8..16] n=9 seed=1 normal stream_offset=0 max_resid=4.98e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [8..17] n=10 seed=1 normal stream_offset=0 max_resid=5.10e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [8..18] n=11 seed=1 normal stream_offset=0 max_resid=4.97e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [8..19] n=12 seed=1 normal stream_offset=0 max_resid=5.50e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [8..20] n=13 seed=1 normal stream_offset=0 max_resid=5.22e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [8..21] n=14 seed=1 normal stream_offset=0 max_resid=5.40e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [8..22] n=15 seed=1 normal stream_offset=0 max_resid=5.54e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [8..23] n=16 seed=1 normal stream_offset=0 max_resid=5.20e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [8..24] n=17 seed=1 normal stream_offset=0 max_resid=5.30e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [9..16] n=8 seed=1 normal stream_offset=1 max_resid=4.82e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [9..17] n=9 seed=1 normal stream_offset=1 max_resid=4.98e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [9..18] n=10 seed=1 normal stream_offset=1 max_resid=4.86e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [9..19] n=11 seed=1 normal stream_offset=1 max_resid=5.32e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [9..20] n=12 seed=1 normal stream_offset=1 max_resid=5.05e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [9..21] n=13 seed=1 normal stream_offset=1 max_resid=5.25e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [9..22] n=14 seed=1 normal stream_offset=1 max_resid=5.45e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [9..23] n=15 seed=1 normal stream_offset=1 max_resid=5.11e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [9..24] n=16 seed=1 normal stream_offset=1 max_resid=5.22e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [10..17] n=8 seed=1 normal stream_offset=2 max_resid=3.42e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [10..18] n=9 seed=1 normal stream_offset=2 max_resid=3.25e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [10..19] n=10 seed=1 normal stream_offset=2 max_resid=3.60e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [10..20] n=11 seed=1 normal stream_offset=2 max_resid=3.36e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [10..21] n=12 seed=1 normal stream_offset=2 max_resid=3.54e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [10..22] n=13 seed=1 normal stream_offset=2 max_resid=3.83e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [10..23] n=14 seed=1 normal stream_offset=2 max_resid=4.20e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [10..24] n=15 seed=1 normal stream_offset=2 max_resid=4.29e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [11..18] n=8 seed=1 normal stream_offset=3 max_resid=2.38e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [11..19] n=9 seed=1 normal stream_offset=3 max_resid=2.24e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [11..20] n=10 seed=1 normal stream_offset=3 max_resid=3.69e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [11..21] n=11 seed=1 normal stream_offset=3 max_resid=3.86e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [11..22] n=12 seed=1 normal stream_offset=3 max_resid=4.15e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [11..23] n=13 seed=1 normal stream_offset=3 max_resid=4.50e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [11..24] n=14 seed=1 normal stream_offset=3 max_resid=4.58e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [12..19] n=8 seed=1 normal stream_offset=4 max_resid=2.30e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [12..20] n=9 seed=1 normal stream_offset=4 max_resid=3.88e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [12..21] n=10 seed=1 normal stream_offset=4 max_resid=4.04e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [12..22] n=11 seed=1 normal stream_offset=4 max_resid=4.34e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [12..23] n=12 seed=1 normal stream_offset=4 max_resid=4.65e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [12..24] n=13 seed=1 normal stream_offset=4 max_resid=4.74e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [13..20] n=8 seed=1 normal stream_offset=5 max_resid=3.86e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [13..21] n=9 seed=1 normal stream_offset=5 max_resid=4.04e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [13..22] n=10 seed=1 normal stream_offset=5 max_resid=4.39e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [13..23] n=11 seed=1 normal stream_offset=5 max_resid=4.67e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [13..24] n=12 seed=1 normal stream_offset=5 max_resid=4.76e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [14..21] n=8 seed=1 normal stream_offset=6 max_resid=4.39e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [14..22] n=9 seed=1 normal stream_offset=6 max_resid=4.71e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [14..23] n=10 seed=1 normal stream_offset=6 max_resid=4.83e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [14..24] n=11 seed=1 normal stream_offset=6 max_resid=4.93e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [15..22] n=8 seed=1 normal stream_offset=7 max_resid=4.68e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [15..23] n=9 seed=1 normal stream_offset=7 max_resid=4.83e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [15..24] n=10 seed=1 normal stream_offset=7 max_resid=4.93e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [16..23] n=8 seed=1 normal stream_offset=8 max_resid=4.39e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [16..24] n=9 seed=1 normal stream_offset=8 max_resid=4.54e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 2 rows [17..24] n=8 seed=1 normal stream_offset=9 max_resid=4.42e-07 tol=7.50e-07
+MATCH Extended Data Fig.7A-B column 5 rows [12..19] n=8 seed=1 normal stream_offset=13 max_resid=4.72e-10 tol=7.50e-10
+MATCH Extended Data Fig.7A-B column 5 rows [12..20] n=9 seed=1 normal stream_offset=13 max_resid=4.70e-10 tol=7.50e-10
+MATCH Extended Data Fig.7A-B column 5 rows [12..21] n=10 seed=1 normal stream_offset=13 max_resid=4.78e-10 tol=7.50e-10
+MATCH Extended Data Fig.7A-B column 5 rows [12..22] n=11 seed=1 normal stream_offset=13 max_resid=5.20e-10 tol=7.50e-10
+MATCH Extended Data Fig.7A-B column 5 rows [12..23] n=12 seed=1 normal stream_offset=13 max_resid=4.89e-10 tol=7.50e-10
+MATCH Extended Data Fig.7A-B column 5 rows [12..24] n=13 seed=1 normal stream_offset=13 max_resid=5.20e-10 tol=7.50e-10
+MATCH Extended Data Fig.7A-B column 5 rows [13..20] n=8 seed=1 normal stream_offset=14 max_resid=5.30e-10 tol=7.50e-10
+MATCH Extended Data Fig.7A-B column 5 rows [13..21] n=9 seed=1 normal stream_offset=14 max_resid=5.42e-10 tol=7.50e-10
+MATCH Extended Data Fig.7A-B column 5 rows [13..22] n=10 seed=1 normal stream_offset=14 max_resid=5.25e-10 tol=7.50e-10
+MATCH Extended Data Fig.7A-B column 5 rows [13..23] n=11 seed=1 normal stream_offset=14 max_resid=5.14e-10 tol=7.50e-10
+MATCH Extended Data Fig.7A-B column 5 rows [13..24] n=12 seed=1 normal stream_offset=14 max_resid=5.82e-10 tol=7.50e-10
+MATCH Extended Data Fig.7A-B column 5 rows [14..21] n=8 seed=1 normal stream_offset=15 max_resid=5.42e-10 tol=7.50e-10
+MATCH Extended Data Fig.7A-B column 5 rows [14..22] n=9 seed=1 normal stream_offset=15 max_resid=5.34e-10 tol=7.50e-10
+MATCH Extended Data Fig.7A-B column 5 rows [14..23] n=10 seed=1 normal stream_offset=15 max_resid=5.15e-10 tol=7.50e-10
+MATCH Extended Data Fig.7A-B column 5 rows [14..24] n=11 seed=1 normal stream_offset=15 max_resid=5.84e-10 tol=7.50e-10
+MATCH Extended Data Fig.7A-B column 5 rows [15..22] n=8 seed=1 normal stream_offset=16 max_resid=4.34e-10 tol=7.50e-10
+MATCH Extended Data Fig.7A-B column 5 rows [15..23] n=9 seed=1 normal stream_offset=16 max_resid=5.03e-10 tol=7.50e-10
+MATCH Extended Data Fig.7A-B column 5 rows [15..24] n=10 seed=1 normal stream_offset=16 max_resid=5.11e-10 tol=7.50e-10
+MATCH Extended Data Fig.7A-B column 5 rows [16..23] n=8 seed=1 normal stream_offset=17 max_resid=4.77e-10 tol=7.50e-10
+MATCH Extended Data Fig.7A-B column 5 rows [16..24] n=9 seed=1 normal stream_offset=17 max_resid=4.90e-10 tol=7.50e-10
+MATCH Extended Data Fig.7A-B column 5 rows [17..24] n=8 seed=1 normal stream_offset=18 max_resid=5.14e-10 tol=7.50e-10
+SKIPPED 11776 windows whose printed precision is coarser than 1% of their SD (a match would not be informative)
+TESTED 47039 windows from 60 sheets against 22 streams (seeds 0-10, normal and uniform), first 600 draws each

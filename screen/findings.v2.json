@@ -1,0 +1,440 @@
+{
+  "schema_version": "2.0",
+  "paper_id": "10.1038--s41467-026-70932-z",
+  "run_id": "r_rng_cd06f7480272ca1a",
+  "paper_metadata": {
+    "authors": "Mengjing Li, Zhenhai Du, Hanzhen Li, Mingyu Zhang, Yining Liu, Fengyu Zhang, Liangjun Hu, Lichuan Gu, Xiangfeng Chen, Tao Huang, Gang Lu, Wai-Yee Chan, Fei Gao, Zi-Jiang Chen, Wei Xie, Hongbin Liu",
+    "journal": "Nature Communications",
+    "year": 2026,
+    "doi": "10.1038/s41467-026-70932-z",
+    "journal_normalized": "Nature Communications",
+    "authors_list": [
+      {
+        "given": "Mengjing",
+        "family": "Li",
+        "full": "Mengjing Li"
+      },
+      {
+        "given": "Zhenhai",
+        "family": "Du",
+        "full": "Zhenhai Du"
+      },
+      {
+        "given": "Hanzhen",
+        "family": "Li",
+        "full": "Hanzhen Li"
+      },
+      {
+        "given": "Mingyu",
+        "family": "Zhang",
+        "full": "Mingyu Zhang"
+      },
+      {
+        "given": "Yining",
+        "family": "Liu",
+        "full": "Yining Liu"
+      },
+      {
+        "given": "Fengyu",
+        "family": "Zhang",
+        "full": "Fengyu Zhang"
+      },
+      {
+        "given": "Liangjun",
+        "family": "Hu",
+        "full": "Liangjun Hu"
+      },
+      {
+        "given": "Lichuan",
+        "family": "Gu",
+        "full": "Lichuan Gu"
+      },
+      {
+        "given": "Xiangfeng",
+        "family": "Chen",
+        "full": "Xiangfeng Chen"
+      },
+      {
+        "given": "Tao",
+        "family": "Huang",
+        "full": "Tao Huang"
+      },
+      {
+        "given": "Gang",
+        "family": "Lu",
+        "full": "Gang Lu"
+      },
+      {
+        "given": "Wai-Yee",
+        "family": "Chan",
+        "full": "Wai-Yee Chan"
+      },
+      {
+        "given": "Fei",
+        "family": "Gao",
+        "full": "Fei Gao"
+      },
+      {
+        "given": "Zi-Jiang",
+        "family": "Chen",
+        "full": "Zi-Jiang Chen"
+      },
+      {
+        "given": "Wei",
+        "family": "Xie",
+        "full": "Wei Xie"
+      },
+      {
+        "given": "Hongbin",
+        "family": "Liu",
+        "full": "Hongbin Liu"
+      }
+    ],
+    "metadata_status": "offline"
+  },
+  "findings": [
+    {
+      "slug": "rng_s_41467_2026_70932_moesm8__extended_data_fi_numpy_legacy_1",
+      "producer": "rng_track",
+      "technique": "no_tool_exists",
+      "computed_by": "deterministic_track",
+      "title": "41467_2026_70932_MOESM8_ESM.xlsx sheet Extended Data Fig.7A-B, columns 'Senp3SKO', 'Mid P…",
+      "description": "41467_2026_70932_MOESM8_ESM.xlsx sheet Extended Data Fig.7A-B, columns 'Senp3SKO', 'Mid PAC': 30 values in 2 block(s) equal, point for point, in the order the values are stored, an affine image of the draws a NumPy generator emits after np.random.seed(1) (largest residual 2.9e-07 of the value range; a chance match this close is expected about 10^-43 times across the whole search). An innocent explanation exists when the figure shows simulated or illustrative data: check whether the paper says so before reading it as measured data.",
+      "location": "41467_2026_70932_MOESM8_ESM.xlsx sheet Extended Data Fig.7A-B, columns 'Senp3SKO', 'Mid PAC', cells B8:B24",
+      "outcome": "problem",
+      "provisional_severity": 2,
+      "severity_is_provisional": true,
+      "impossible": false,
+      "quarantined": true,
+      "quarantine_reason": "rngdetect: a new deterministic detector. A match shows that these values equal the output of a seeded random-number generator; it does not show that the paper presents them as measured data (simulation and illustration figures are legitimate). Synthetic benchmark 18/18, but precision on real papers is not yet measured, so read the figure and its caption before treating this as evidence.",
+      "inputs": {
+        "file": "41467_2026_70932_MOESM8_ESM.xlsx",
+        "page": null,
+        "generator": "numpy_legacy:normal:even",
+        "seed": 1,
+        "stream_position": 0,
+        "n_values": 30,
+        "n_blocks": 2,
+        "match_kind": "ordered",
+        "tier": 2,
+        "excess_bits": 143.9,
+        "log10_chance": -43.3,
+        "sheet": "Extended Data Fig.7A-B",
+        "column": "Senp3SKO",
+        "cells": [
+          "B8:B24"
+        ],
+        "cells_exact": true
+      },
+      "reported": {
+        "observed_first_values": [
+          1.944271,
+          0.925556,
+          0.963635,
+          0.715438,
+          1.598517,
+          0.15573,
+          1.999153,
+          0.857469,
+          1.349604,
+          1.09065,
+          1.87036,
+          0.265705,
+          1.057372,
+          1.029291,
+          1.720776,
+          0.703173,
+          1.125703
+        ],
+        "units": "source coordinates"
+      },
+      "computed": {
+        "generated_first_values": [
+          1.944271,
+          0.925555,
+          0.963635,
+          0.715438,
+          1.598517,
+          0.15573,
+          1.999153,
+          0.857469,
+          1.349604,
+          1.09065,
+          1.87036,
+          0.265705,
+          1.057372,
+          1.029291,
+          1.720776,
+          0.703173,
+          1.125703
+        ],
+        "blocks": [
+          {
+            "tier": 2,
+            "kind": "ordered",
+            "generator": "numpy_legacy:normal:even",
+            "seed": 1,
+            "offset": 0,
+            "n": 17,
+            "obs_start": 4,
+            "obs_end": 21,
+            "axis": "column",
+            "family": "Senp3SKO",
+            "scope": "family",
+            "role_hint": "data",
+            "rel_resid": 2.873394977974118e-07,
+            "excess_bits": 143.9409972793343,
+            "log10_chance": -43.33055778686714,
+            "loc": null,
+            "scale": null,
+            "a": 1.2042574197548634,
+            "b": 0.4555766694462805,
+            "max_abs_resid": 5.296882390481983e-07,
+            "tolerance": 5.000000005000001e-06,
+            "kit_block": "F1B1",
+            "clipped_indices": [],
+            "replay_params": {
+              "a": 1.2042575,
+              "b": 0.4555767,
+              "decimals": 7,
+              "form": "a + b * draw",
+              "printed_as": "round",
+              "clipped_at_bound": 0,
+              "misses_printed_precision_by_steps": null
+            }
+          },
+          {
+            "tier": 2,
+            "kind": "ordered",
+            "generator": "numpy_legacy:normal:even",
+            "seed": 1,
+            "offset": 13,
+            "n": 13,
+            "obs_start": 8,
+            "obs_end": 21,
+            "axis": "column",
+            "family": "Mid PAC",
+            "scope": "family",
+            "role_hint": "data",
+            "rel_resid": 1.5919012830130298e-09,
+            "excess_bits": 95.43563414483523,
+            "log10_chance": -28.728988532809048,
+            "loc": null,
+            "scale": null,
+            "a": 0.16696042509058248,
+            "b": 0.10716445990047781,
+            "max_abs_resid": 5.20377699264607e-10,
+            "tolerance": 5.000000005000001e-09,
+            "kit_block": "F1B2",
+            "clipped_indices": [],
+            "replay_params": {
+              "a": 0.1669604264428576,
+              "b": 0.10716446238030984,
+              "decimals": null,
+              "form": "a + b * draw",
+              "printed_as": "round",
+              "clipped_at_bound": 2,
+              "misses_printed_precision_by_steps": 0.0
+            }
+          }
+        ],
+        "n_blocks_not_listed": 0,
+        "replay": "# ---- numpy_legacy, seed 1: 2 matched block(s) ----\nimport numpy as np\nnp.random.seed(1)\n# stream position 0: sheet Extended Data Fig.7A-B Senp3SKO axis column [family] obs[4:21] (source coordinate units; tier 2, n=17, max|resid|=5.30e-07)\nnp.random.normal(1.20426, 0.455577, 17)\n# stream position 13: sheet Extended Data Fig.7A-B Mid PAC axis column [family] obs[8:21] (source coordinate units; tier 2, n=13, max|resid|=5.20e-10)\nnp.random.normal(0.16696, 0.107164, 13)\n",
+        "replay_kit": {
+          "dir": "forensic_review_rng/replay",
+          "blocks": [
+            "F1B1",
+            "F1B2"
+          ],
+          "all_reproduced": false,
+          "python": "35 of 43 claimed values reproduced (2 more within one unit of the last printed digit) (6 more within the screen's fit tolerance).",
+          "r": null,
+          "octave": null,
+          "not_replayable": []
+        }
+      },
+      "anchors": [
+        {
+          "kind": "table_cell",
+          "file": "supplementary/41467_2026_70932_MOESM8_ESM.xlsx",
+          "cells": [
+            "B8:B24"
+          ],
+          "label": "Senp3SKO",
+          "approximate": false,
+          "sheet": "Extended Data Fig.7A-B"
+        },
+        {
+          "kind": "table_cell",
+          "file": "supplementary/41467_2026_70932_MOESM8_ESM.xlsx",
+          "cells": [
+            "E12:E24"
+          ],
+          "label": "Mid PAC",
+          "approximate": false,
+          "sheet": "Extended Data Fig.7A-B"
+        }
+      ],
+      "notes": "Reproduce with: rngdetect screen '41467_2026_70932_MOESM8_ESM.xlsx' (rngdetect 0.1.0, code 3f0d7aa1d74ca016). The replay in `computed.replay` regenerates the matched values; `computed.blocks` lists every matched block. Matched cells are listed per block in `anchors` (file supplementary/41467_2026_70932_MOESM8_ESM.xlsx, sheet 'Extended Data Fig.7A-B').",
+      "reproduction_kind": "no_command_applies",
+      "finding_id": "f_7432a5064ac078c4",
+      "finding_id_hasher": "1",
+      "severity": 2
+    },
+    {
+      "slug": "rng_s_41467_2026_70932_moesm8__fig_2d_numpy_legacy_1",
+      "producer": "rng_track",
+      "technique": "no_tool_exists",
+      "computed_by": "deterministic_track",
+      "title": "41467_2026_70932_MOESM8_ESM.xlsx sheet Fig.2D, row 'II-V': 15 values reproduce NumPy np.r…",
+      "description": "41467_2026_70932_MOESM8_ESM.xlsx sheet Fig.2D, row 'II-V': 15 values in 1 block(s) equal, point for point, in the order the values are stored, an affine image of the draws a NumPy generator emits after np.random.seed(1) (largest residual 8.7e-05 of the value range; a chance match this close is expected about 10^-34 times across the whole search). An innocent explanation exists when the figure shows simulated or illustrative data: check whether the paper says so before reading it as measured data.",
+      "location": "41467_2026_70932_MOESM8_ESM.xlsx sheet Fig.2D, row 'II-V', cells H8:V8",
+      "outcome": "problem",
+      "provisional_severity": 2,
+      "severity_is_provisional": true,
+      "impossible": false,
+      "quarantined": true,
+      "quarantine_reason": "rngdetect: a new deterministic detector. A match shows that these values equal the output of a seeded random-number generator; it does not show that the paper presents them as measured data (simulation and illustration figures are legitimate). Synthetic benchmark 18/18, but precision on real papers is not yet measured, so read the figure and its caption before treating this as evidence.",
+      "inputs": {
+        "file": "41467_2026_70932_MOESM8_ESM.xlsx",
+        "page": null,
+        "generator": "numpy_legacy:normal:even",
+        "seed": 1,
+        "stream_position": 0,
+        "n_values": 15,
+        "n_blocks": 1,
+        "match_kind": "ordered",
+        "tier": 2,
+        "excess_bits": 113.4,
+        "log10_chance": -34.2,
+        "sheet": "Fig.2D",
+        "column": "II-V",
+        "cells": [
+          "H8:V8"
+        ],
+        "cells_exact": true
+      },
+      "reported": {
+        "observed_first_values": [
+          0.4949,
+          0.2189,
+          0.2292,
+          0.162,
+          0.4012,
+          0.0103,
+          0.5098,
+          0.2004,
+          0.3338,
+          0.2636,
+          0.4749,
+          0.0401,
+          0.2546,
+          0.247,
+          0.4344
+        ],
+        "units": "source coordinates"
+      },
+      "computed": {
+        "generated_first_values": [
+          0.494919,
+          0.218889,
+          0.229207,
+          0.161956,
+          0.401234,
+          0.010299,
+          0.509789,
+          0.200441,
+          0.333789,
+          0.263623,
+          0.474892,
+          0.040098,
+          0.254606,
+          0.246997,
+          0.434361
+        ],
+        "blocks": [
+          {
+            "tier": 2,
+            "kind": "ordered",
+            "generator": "numpy_legacy:normal:even",
+            "seed": 1,
+            "offset": 0,
+            "n": 15,
+            "obs_start": 6,
+            "obs_end": 21,
+            "axis": "row",
+            "family": "II-V",
+            "scope": "family",
+            "role_hint": "data",
+            "rel_resid": 8.74602240208544e-05,
+            "excess_bits": 113.44737276996966,
+            "log10_chance": -34.151062133034024,
+            "loc": null,
+            "scale": null,
+            "a": 0.2944059158434862,
+            "b": 0.12344219531715865,
+            "max_abs_resid": 4.368638189841678e-05,
+            "tolerance": 0.0005000000005,
+            "kit_block": "F2B1",
+            "clipped_indices": [],
+            "replay_params": {
+              "a": 0.29441,
+              "b": 0.12344,
+              "decimals": 5,
+              "form": "a + b * draw",
+              "printed_as": "round",
+              "clipped_at_bound": 0,
+              "misses_printed_precision_by_steps": null
+            }
+          }
+        ],
+        "n_blocks_not_listed": 0,
+        "replay": "# ---- numpy_legacy, seed 1: 1 matched block(s) ----\nimport numpy as np\nnp.random.seed(1)\n# stream position 0: sheet Fig.2D II-V axis row [family] obs[6:21] (source coordinate units; tier 2, n=15, max|resid|=4.37e-05)\nnp.random.normal(0.294406, 0.123442, 15)\n",
+        "replay_kit": {
+          "dir": "forensic_review_rng/replay",
+          "blocks": [
+            "F2B1"
+          ],
+          "all_reproduced": false,
+          "python": "35 of 43 claimed values reproduced (2 more within one unit of the last printed digit) (6 more within the screen's fit tolerance).",
+          "r": null,
+          "octave": null,
+          "not_replayable": []
+        }
+      },
+      "anchors": [
+        {
+          "kind": "table_cell",
+          "file": "supplementary/41467_2026_70932_MOESM8_ESM.xlsx",
+          "cells": [
+            "H8:V8"
+          ],
+          "label": "II-V",
+          "approximate": false,
+          "sheet": "Fig.2D"
+        }
+      ],
+      "notes": "Reproduce with: rngdetect screen '41467_2026_70932_MOESM8_ESM.xlsx' (rngdetect 0.1.0, code 3f0d7aa1d74ca016). The replay in `computed.replay` regenerates the matched values; `computed.blocks` lists every matched block. Matched cells are listed per block in `anchors` (file supplementary/41467_2026_70932_MOESM8_ESM.xlsx, sheet 'Fig.2D').",
+      "reproduction_kind": "no_command_applies",
+      "finding_id": "f_f54d8eadaeba41de",
+      "finding_id_hasher": "1",
+      "severity": 2
+    }
+  ],
+  "channels": {
+    "rng_track": {
+      "state": "ran",
+      "detail": "rngdetect 0.1.0 screened the article XML and 1 supplementary spreadsheet(s). 10.1038--s41467-026-70932-z.xml: 1 table(s) with cells, 7 numeric column(s)/row(s) of 8 or more values searched; 41467_2026_70932_MOESM8_ESM.xlsx: 2771 numeric column(s)/row(s) searched"
+    }
+  },
+  "adjudication": {
+    "ran": false
+  },
+  "provenance": {
+    "pipeline_version": "rngdetect 0.1.0 (code 3f0d7aa1d74ca016)",
+    "analysed_at": "2026-11-13T21:42:05+00:00",
+    "analysed_at_source": "recorded",
+    "backend": "rngdetect"
+  },
+  "paper_title": "Nucleolar migration regulates meiotic sex chromosome inactivation via phase separation during mammalian spermatogenesis"
+}
