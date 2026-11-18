@@ -163,7 +163,7 @@ cover the rest of the reproduction.
 | `compare.csv` | published, exact generated float and difference for each reproduced cell |
 | `checks.py` | the supporting observations above |
 | `sweep_workbook.py` | optional sweep of every run of the workbook against NumPy seeds 0-10 (needs `openpyxl` and `sources/`) |
-| `screen/` | `workbook_sweep.txt` (sweep output), `findings.v2.json` and `run_meta.json` (the original screen's findings and inputs) |
+| `screen/` | `workbook_sweep.txt` (sweep output), `findings.v2.json` (the original screen's findings) |
 | `requirements.txt` | `numpy`, `scipy` (and `openpyxl` for the optional sweep and transcription check) |
 | `sources/` | the downloaded workbook; not committed |
 | `rngdetect_replay_kit/` | the `rngdetect` replay kit: `published_values.csv` (each matched value with its sheet and cell), `replay.py`, and the `compare.csv` they write |
