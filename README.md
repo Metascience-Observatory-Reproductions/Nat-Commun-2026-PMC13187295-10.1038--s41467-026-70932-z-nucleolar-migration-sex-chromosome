@@ -11,6 +11,10 @@
 
 Mengjing Li, Zhenhai Du, Hanzhen Li, Mingyu Zhang, Yining Liu, Fengyu Zhang, Liangjun Hu, Lichuan Gu, Xiangfeng Chen, Tao Huang, Gang Lu, Wai-Yee Chan, Fei Gao, Zi-Jiang Chen, Wei Xie, Hongbin Liu. "Nucleolar migration regulates meiotic sex chromosome inactivation via phase separation during mammalian spermatogenesis". *Nature Communications* 17, 4485 (2026). DOI: [10.1038/s41467-026-70932-z](https://doi.org/10.1038/s41467-026-70932-z). Europe PMC: [PMC13187295](https://europepmc.org/article/PMC/PMC13187295).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Table or Dataset
 
 The values are in the paper's Source data workbook (`41467_2026_70932_MOESM8_ESM.xlsx`, listed as "Source data" in the article). The Data availability statement says: "The raw data of quantifications presented in the main figures and Supplementary Figs. are provided as Source data with this paper."
@@ -175,7 +179,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Acknowledgements). "This work was supported by the National Natural Science Foundation of China (82571853 to H.B.L, 31988101 to Z.-J.C., 31988101, 31725018 to W.X., 32541006 to Z.D.); the Research Unit of Gametogenesis and Health of ART-Offspring, Chinese Academy of Medical Sciences (2021-I2M-5-001 to Z.-J.C.); the National Key R&D Program of China (2021YFA1100102 to W.X.); the Postdoctoral Innovative Talent Support Program of Shandong province (21520075311028 to M.L.); the China Postdoctoral Science Foundation (2025M782093 to M.L.); the China Postdoctoral Science Fund-Special Fund (2023T160352 to Z.D.), and Tsinghua-Peking Center for Life Sciences (WX). W.X. is a recipient of an HHMI International Research Scholar award and the New Cornerstone Investigator award."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
